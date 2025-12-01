@@ -1,0 +1,32 @@
+html,body{
+    margin: 0;
+    height:100%;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    background:whitesmoke;
+}
+header{
+    height:50px;
+    line-height:50px;
+    background: #4955a9;
+    color: white;
+    font-size:14pt;
+    font-weight:bold;
+
+}
+footer{
+    height: 30px;
+    line-height: 30px;
+    background: #4955a9;
+    color: white;
+    font-size: 8pt;
+    text-align: center;
+}
+section{
+    height:calc(100% - 80px);
+    overflow: auto;
+   
+}
+table,th{
+     text-align: center;
+}
